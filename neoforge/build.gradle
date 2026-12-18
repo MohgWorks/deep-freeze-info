@@ -1,0 +1,17 @@
+plugins { id 'java-library'; id 'net.neoforged.moddev' version '2.0.151' }
+version = '1.0.0+26.4-neoforge'
+group = 'dev.deepfreezeinfo'
+base { archivesName = 'deepfreezeinfo' }
+repositories { maven { url = 'https://api.modrinth.com/maven' } }
+neoForge {
+  version = '26.4.1.0-beta'
+  runs { client { client() }; server { server() } }
+  mods { deepfreezeinfo { sourceSet sourceSets.main } }
+}
+dependencies { implementation 'maven.modrinth:jade:TGzBmrcQ' }
+sourceSets.main {
+  java.srcDir '../common/src/main/java'
+  resources.srcDir '../common/src/main/resources'
+}
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+processResources { inputs.property 'version', project.version; filesMatching('META-INF/neoforge.mods.toml') { expand 'version': project.version } }

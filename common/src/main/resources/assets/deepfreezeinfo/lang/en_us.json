@@ -1,0 +1,14 @@
+{
+  "config.jade.plugin_deepfreezeinfo.brittle_ice": "Brittle Ice Cracks",
+  "config.jade.plugin_deepfreezeinfo.icicle": "Icicle Length and Melting",
+  "config.jade.plugin_deepfreezeinfo.jukebox_playlist": "Jukebox Playlist",
+  "deepfreezeinfo.brittle_ice.cracks": "Cracks: %s",
+  "deepfreezeinfo.brittle_ice.breaks_next": "Breaks on the next crack!",
+  "deepfreezeinfo.icicle.length": "Length: %s",
+  "deepfreezeinfo.icicle.light": "Light at its base: %s (melts above %s)",
+  "deepfreezeinfo.icicle.will_fall": "Melting: it will fall!",
+  "deepfreezeinfo.icicle.will_melt": "Melting: it will break",
+  "deepfreezeinfo.jukebox.playlist": "Playlist: %s discs",
+  "deepfreezeinfo.jukebox.next": "Up next: %s",
+  "deepfreezeinfo.jukebox.repeat": "Up next: the same disc again"
+}

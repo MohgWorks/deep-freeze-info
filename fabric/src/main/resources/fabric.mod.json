@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "deepfreezeinfo",
+  "version": "${version}",
+  "name": "Deep Freeze Info",
+  "description": "A Jade add-on for the Deep Freeze update: brittle ice cracks, icicle melting warnings and the jukebox playlist.",
+  "authors": ["MohgWorks"],
+  "license": "MIT",
+  "icon": "assets/deepfreezeinfo/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "jade": ["dev.deepfreezeinfo.DeepFreezePlugin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.4 <26.5",
+    "jade": ">=26.4.1"
+  }
+}
