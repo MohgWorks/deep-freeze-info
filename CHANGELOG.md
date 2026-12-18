@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- New mod icon (the framed ice badge used on the store pages).
+
 ## 1.0.0 (Minecraft 26.4, 26.4.1)
 
 ### Added
