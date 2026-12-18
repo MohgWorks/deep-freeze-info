@@ -1,0 +1,32 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "deepfreezeinfo"
+version = "${version}"
+displayName = "Deep Freeze Info"
+authors = "MohgWorks"
+iconFile = "assets/deepfreezeinfo/icon.png"
+description = '''A Jade add-on for the Deep Freeze update: brittle ice cracks, icicle melting warnings and the jukebox playlist.'''
+
+[[dependencies.deepfreezeinfo]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.4,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.deepfreezeinfo]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4,26.5)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.deepfreezeinfo]]
+modId = "jade"
+type = "required"
+versionRange = "[26.4.1,)"
+ordering = "AFTER"
+side = "BOTH"
