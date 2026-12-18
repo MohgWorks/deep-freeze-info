@@ -24,3 +24,12 @@ Needs JDK 25. Targets Minecraft 26.4 and 26.4.1, Fabric Loader 0.20+, NeoForge 2
 ## License
 
 MIT
+
+## Releasing
+
+Publishing a GitHub release runs `.github/workflows/publish.yml`. It builds both jars and uploads them to Modrinth and CurseForge, using the changelog in `CHANGELOG.md`. One-time setup in the repo's Settings → Secrets and variables → Actions:
+
+- Secrets: `MODRINTH_TOKEN`, `CURSEFORGE_TOKEN`
+- Variables: `MODRINTH_ID` (the project's ID or slug) and `CURSEFORGE_ID` (the number on the project page)
+
+Before a release, bump `version` in both `build.gradle` files and add a section to `CHANGELOG.md`.
